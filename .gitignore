@@ -1,0 +1,12 @@
+*
+!/.gitignore
+!/README.md
+!/LICENSE
+!/extension/
+!/extension/collector.js
+!/extension/sampling.js
+!/extension/pdf.js
+!/extension/worker.js
+!/extension/manifest.json
+!/tests/
+!/tests/core.test.cjs
