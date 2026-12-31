@@ -1,7 +1,7 @@
 {
   "manifest_version": 3,
   "name": "录播课件转 PDF",
-  "version": "1.6.1",
+  "version": "1.6.2",
   "commands": {
     "_execute_action": {
       "suggested_key": {
@@ -22,5 +22,5 @@
     "storage",
     "webNavigation"
   ],
-  "host_permissions": []
+  "host_permissions": ["https://rms-v5.xjtu.edu.cn/*"]
 }
